@@ -11,13 +11,52 @@
     <div class="header">
       <p class="header-eyebrow">Catálogo Oficial</p>
       <h1>Vehículos de Alto Rendimiento</h1>
-      <p class="header-sub">Selecciona tu próximo auto deportivo</p>
+      <p class="header-sub">Gestiona tu flota de vehículos deportivos</p>
     </div>
 
+    <!-- FORMULARIO -->
+    <div class="form-wrapper">
+      <div class="form-card">
+        <h2 class="form-title" id="form-title">➕ Agregar Vehículo</h2>
+        <div class="form-grid">
+          <div class="field">
+            <label>Marca</label>
+            <input type="text" id="input-marca" placeholder="Ej: Ferrari" />
+          </div>
+          <div class="field">
+            <label>Modelo</label>
+            <input type="text" id="input-modelo" placeholder="Ej: F40" />
+          </div>
+          <div class="field">
+            <label>Año</label>
+            <input type="number" id="input-anio" placeholder="Ej: 2023" />
+          </div>
+          <div class="field">
+            <label>Caballos (HP)</label>
+            <input type="number" id="input-caballos" placeholder="Ej: 500" />
+          </div>
+          <div class="field">
+            <label>Precio (DOP)</label>
+            <input type="number" id="input-precio" placeholder="Ej: 250000" />
+          </div>
+          <div class="field">
+            <label>Imagen (URL)</label>
+            <input type="text" id="input-imagen" placeholder="https://..." />
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn-cancel" id="btn-cancel" style="display:none">✕ Cancelar</button>
+          <button class="btn-submit" id="btn-submit">➕ Agregar Vehículo</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTÓN CARGAR -->
     <div class="btn-wrapper">
       <button class="btn" id="btnCargar">Cargar Vehículos</button>
     </div>
 
+    <!-- CARDS -->
     <div id="cards-container"></div>
 
     <script type="module" src="./src/js/main.js"></script>
